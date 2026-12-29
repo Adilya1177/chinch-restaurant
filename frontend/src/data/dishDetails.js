@@ -5,7 +5,7 @@ const dishDetails = {
     photo: "/images/dishes/41.jpeg",
     composition: "Состав будет добавлен позже"
   },
-  "БАТАТ ФРИ, ТРЮФЕЛЬНЫЙ МУСС": {
+  "БАТАТ ФРИ, ТЁРТЫЙ ПАРМЕЗАН": {
     photo: "/images/dishes/43.jpeg",
     composition: "Состав будет добавлен позже"
   },
@@ -57,7 +57,7 @@ const dishDetails = {
     photo: "/images/dishes/57.jpeg",
     composition: "Состав будет добавлен позже"
   },
-  "КРЕВЕТКИ, ШПИНАТ, АВОКАДО, ТОМАТ": {
+  "КРЕВЕТКИ, АВОКАДО, ТОМАТ": {
     photo: "/images/dishes/1.jpeg",
     composition: "Состав будет добавлен позже"
   },
@@ -89,7 +89,7 @@ const dishDetails = {
     photo: "/images/dishes/LOSOS-POD-SHUBOJ.jpeg",
     composition: "Состав будет добавлен позже"
   },
-  "ЛОСОСЬ, ПАРМЕЗАН, РУККОЛА": {
+  "ЛОСОСЬ, ПАРМЕЗАН": {
     photo: "/images/dishes/37.jpeg",
     composition: "Состав будет добавлен позже"
   },
@@ -125,7 +125,7 @@ const dishDetails = {
     photo: "/images/dishes/66.jpeg",
     composition: "Состав будет добавлен позже"
   },
-  "ПАСТРАМИ, ХАШБРАУН, ШПИНАТ": {
+  "ПАСТРАМИ, ХАШБРАУН, ТОМАТ": {
     photo: "/images/dishes/2.jpeg",
     composition: "Состав будет добавлен позже"
   },
@@ -133,7 +133,7 @@ const dishDetails = {
     photo: "/images/dishes/39.jpeg",
     composition: "Состав будет добавлен позже"
   },
-  "РИСОВАЯ КАША, КЛУБНИКА, ГРАНОЛА": {
+  "РИСОВАЯ КАША, ГОЛУБИКА, ГРАНОЛА": {
     photo: "/images/dishes/12.jpeg",
     composition: "Состав будет добавлен позже"
   },
@@ -157,7 +157,7 @@ const dishDetails = {
     photo: "/images/dishes/63.jpeg",
     composition: "Состав будет добавлен позже"
   },
-  "СЫРНИКИ, КЛУБНИКА, ЛИМОННАЯ СМЕТАНА": {
+  "СЫРНИКИ, МУСС ИЗ ВАРЁНОЙ СГУЩЕНКИ": {
     photo: "/images/dishes/19.jpeg",
     composition: "Состав будет добавлен позже"
   },
@@ -197,7 +197,7 @@ const dishDetails = {
     photo: "/images/dishes/40.jpeg",
     composition: "Состав будет добавлен позже"
   },
-  "ШАКШУКА, КОЛБАСКИ, ФЕТА, ШПИНАТ": {
+  "ШАКШУКА, КРЕМ-ЧИЗ, ЗАПЕЧЁННЫЙ ПЕРЕЦ": {
     photo: "/images/dishes/7.jpeg",
     composition: "Состав будет добавлен позже"
   },
@@ -292,7 +292,7 @@ const dishDetails = {
     photo: "/images/dishes/4.jpeg",
     composition: "Состав будет добавлен позже"
   },
-  "ЗАПЕЧЁННЫЙ БАКЛАЖАН, КРЕМ ИЗ ПЕРЦА, ФЕТА": {
+  "ХРУСТЯЩИЙ БАКЛАЖАН, ТОМАТЫ, ФЕТА": {
     photo: "/images/dishes/21.jpeg",
     composition: "Состав будет добавлен позже"
   },
@@ -342,6 +342,58 @@ const dishDetails = {
   },
   "ЧЁРНЫЙ ТРЮФЕЛЬ, ПАРМЕЗАН": {
     photo: "/images/dishes/36.jpeg",
+    composition: "Состав будет добавлен позже"
+  },
+  "НЬОККИ С МОРЕПРОДУКТАМИ, ЧИЛИ, ПАРМЕЗАН": {
+    photo: "/images/dishes/70.jpeg",
+    composition: "Состав будет добавлен позже"
+  },
+  "ЗЕЛЁНЫЙ САЛАТ, ТУНЕЦ, БЕЙБИ-КАРТОФЕЛЬ": {
+    photo: "/images/dishes/71.jpeg",
+    composition: "Состав будет добавлен позже"
+  },
+  "ЛЕПЁШКА РОТИ, РВАНАЯ ГОВЯДИНА, МАРИНОВАННЫЙ ЛУК": {
+    photo: "/images/dishes/72.jpeg",
+    composition: "Состав будет добавлен позже"
+  },
+  "СЭНДВИЧ БРИОШЬ, РВАНАЯ ГОВЯДИНА, КАРАМЕЛЕЗИРОВАНННЫЙ ЛУК": {
+    photo: "/images/dishes/73.jpeg",
+    composition: "Состав будет добавлен позже"
+  },
+  "УТИНАЯ ГРУДКА, КРЕМ-ПЮРЕ ИЗ СЕЛЬДЕРЕЯ": {
+    photo: "/images/dishes/74.jpeg",
+    composition: "Состав будет добавлен позже"
+  },
+  "ФИЛЕ СИБАСА, ЦУКИНИ, ТОМАТЫ ЧЕРРИ": {
+    photo: "/images/dishes/75.jpeg",
+    composition: "Состав будет добавлен позже"
+  },
+  "МИМОЗА, ЛОСОСЬ СЛАБОЙ СОЛИ, КРАСНАЯ ИКРА": {
+    photo: "/images/dishes/76.jpeg",
+    composition: "Состав будет добавлен позже"
+  },
+  "СУП С МОРЕПРОДУКТАМИ": {
+    photo: "/images/dishes/77.jpeg",
+    composition: "Состав будет добавлен позже"
+  },
+  "ПАСТА ТОРТИЛЬОНИ, РВАНАЯ ГОВЯДИНА, ТОМАТНАЯ САЛЬСА": {
+    photo: "/images/dishes/78.jpeg",
+    composition: "Состав будет добавлен позже"
+  },
+  "БЕФСТРОГАНОВ, РВАНАЯ ГОВЯДИНА, СМЭШ-КАРТОФЕЛЬ": {
+    photo: "/images/dishes/79.jpeg",
+    composition: "Состав будет добавлен позже"
+  },
+  "ПАСТА ЛИНГВИНИ, КРАБ, ЧИЛИ": {
+    photo: "/images/dishes/80.jpeg",
+    composition: "Состав будет добавлен позже"
+  },
+  "ОЛИВЬЕ ГОВЯДИНА | КРАБ": {
+    photo: "/images/dishes/81.jpeg",
+    composition: "Состав будет добавлен позже"
+  },
+  "САЛАТ С УТИНОЙ ГРУДКОЙ, ГРУША, ГРАНАТ": {
+    photo: "/images/dishes/82.jpeg",
     composition: "Состав будет добавлен позже"
   },
 };
